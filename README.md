@@ -2,6 +2,10 @@
 
 # Laravel Go Clearbit
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-clearbit?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-clearbit/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-clearbit/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-clearbit/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-clearbit?style=flat-square)](LICENSE.md)
+
 Clearbit API client for [Laravel for Go](https://go.laravel.com): person, company and combined enrichment, Reveal (IP to company), Name to Domain and Prospector.
 
 Go port of [jeffersongoncalves/laravel-clearbit](https://github.com/jeffersongoncalves/laravel-clearbit). A refused call is a `*clearbit.APIError` (the body's `error.message`, `error.type` or `message`, the status and the whole body) instead of a `null`; an empty argument is a `*clearbit.ArgumentError` and sends nothing.
